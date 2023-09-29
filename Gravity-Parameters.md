@@ -29,4 +29,4 @@ To conform with how the game configures stages with a custom center of gravity, 
 
 Likewise, undoing the effect should reconfigure the value of `radar_shape` to `radar_shape_square`.
 
-Regarding mod file distribution, keep in mind that this modification can result in file conflicts if two or more mods include this file. It may be wise to distribute the resulting mod file as a PRCX or PRCXML patch file to avoid this situation. A guide for creating a PRCX or PRCXML file can be found [here](https://github.com/Raytwo/ARCropolis/wiki/Param-Patching).
+Regarding mod file distribution, keep in mind that this modification can result in file conflicts if two or more mods include this file. It may be wise to distribute the resulting mod file as a PRCX or PRCXML patch file to avoid this situation. A guide for creating a PRCX or PRCXML file can be found [here](https://github.com/Raytwo/ARCropolis/wiki/Param-Patching-(Features)).
