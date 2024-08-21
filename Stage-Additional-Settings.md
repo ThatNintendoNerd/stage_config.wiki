@@ -370,7 +370,7 @@ These flags can be combined to produce a unique setting. Some presets are listed
 | 5 | Guarantees the location of the stage will take place in the Stone Shore.<br>Fixes the time of day to nighttime.<br>Omits both farm animals and monsters from the background of the stage. | :heavy_check_mark: [[11]](#11) | :heavy_check_mark: |
 | 6 | Guarantees the location of the stage will take place in the Plains.<br>Guarantees the farm animal will be a pair of chickens.<br>Fixes the time of day to daytime.<br>Omits monsters from the background of the stage. | :heavy_check_mark: [[11]](#11) | :heavy_check_mark: |
 
-<a id="10">[10]</a> For the Battlefield and Omega forms, changes to the biome are not reflected, and farm animals do not appear in the four-player version of the stage.
+<a id="11">[11]</a> For the Battlefield and Omega forms, changes to the biome are not reflected, and farm animals do not appear in the four-player version of the stage.
 
 ## Mishima Dojo
 
