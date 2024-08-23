@@ -2,12 +2,12 @@ Some stages can be configured to utilize special preprogrammed behavior via nume
 
 stage_config allows a mod creator to use these settings outside of Spirits. Please note that stage settings specified in the configuration file are ignored in spirit battles and Classic Mode, favoring the intended stage setting instead.
 
-# Spirits Stage Settings
+# Spirit Battle Stage Settings
 
-Some settings may be usable with the stage's Battlefield and Omega forms or with hazards off:
+Some settings may be usable with the stage's Battlefield and Omega forms or with stage hazards disabled:
 
 - :heavy_check_mark: indicates the setting functions as intended for that scenario.
-- :x: indicates the affected stage element is not available for that scenario, and thus has no effect.
+- :x: indicates the setting is not valid or applicable for that scenario, and thus has no effect.
 
 ## Final Destination
 
