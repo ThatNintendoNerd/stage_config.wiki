@@ -16,7 +16,7 @@ Create a new key/value pair under the `is_flat_stage` table, where the key is th
 
 ```toml
 [is_flat_stage]
-Fzero_Porttown = false
+Fzero_Mutecity3DS = false
 ```
 
 ```toml
