@@ -7,6 +7,7 @@ Welcome to the stage_config wiki! This page gives a brief overview about the usa
 - [Gravity Parameters](https://github.com/ThatNintendoNerd/stage_config/wiki/Gravity-Parameters)
 - [Stage Additional Settings](https://github.com/ThatNintendoNerd/stage_config/wiki/Stage-Additional-Settings)
 - [Discarding Stage Code](https://github.com/ThatNintendoNerd/stage_config/wiki/Discarding-Stage-Code)
+- [Forcing a Stage Hazards Setting](https://github.com/ThatNintendoNerd/stage_config/wiki/Forcing-a-Stage-Hazards-Setting)
 
 # Downloading and Installing the Plugin
 
@@ -31,6 +32,7 @@ Create a new text file and name it `config_stage.toml`. This configuration file 
 | `[is_flat_stage]` | Enables/disables the flattening effect applied to various kinds of objects. |
 | `[gravity_param]` | Enables/disables the curvature of gravity and allows for specifying the gravitational center point. |
 | `[stage_additional_settings]` | Enables the use of stage settings from spirit battles outside of Spirits. |
+| `[gimmick_param]` | Enables/disables stage hazards for a particular stage. |
 
 ### Arrays
 
