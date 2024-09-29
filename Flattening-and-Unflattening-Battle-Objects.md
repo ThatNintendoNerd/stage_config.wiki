@@ -12,7 +12,7 @@ To clarify, this is not the same effect that the camera's [orthographic projecti
 
 # Configuration
 
-Create a new key/value pair under the `is_flat_stage` table, where the key is the internal stage name, and the value is a Boolean flag determining if the stage will flatten all battle objects. Examples are given below:
+Create a new key–value pair under the `is_flat_stage` table, where the key is the internal stage name, and the value is a Boolean flag determining if the stage will flatten all battle objects. Examples are given below:
 
 ```toml
 [is_flat_stage]
