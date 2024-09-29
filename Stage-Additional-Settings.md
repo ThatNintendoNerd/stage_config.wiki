@@ -397,7 +397,7 @@ These flags can be combined to produce a unique setting. Some presets are listed
 
 # Configuration
 
-Create a new key/value pair under the `stage_additional_settings` table, where the key is the internal stage name, and the value is the target setting number. An example is given below:
+Create a new key–value pair under the `stage_additional_settings` table, where the key is the internal stage name, and the value is the target setting number. An example is given below:
 
 ```toml
 [stage_additional_settings]
