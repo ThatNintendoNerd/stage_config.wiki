@@ -44,7 +44,7 @@ An example of a valid unique identifier comes from Town and City: `__VillageC__`
 
 # Configuration
 
-Create a new key/value pair under the `new_dynamic_collisions` table, where the key is the internal stage name, and the value is an array of parent model names assigned to dynamic ground collision objects. Examples are given below:
+Create a new key–value pair under the `new_dynamic_collisions` table, where the key is the internal stage name, and the value is an array of parent model names assigned to dynamic ground collision objects. Examples are given below:
 
 ```toml
 [new_dynamic_collisions]
