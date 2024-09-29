@@ -2,7 +2,13 @@ While most stages throughout the franchise have a flat gravitational plane, only
 
 # Configuration
 
-Create a new key–value pair under the `gravity_param` table, where the key is the internal stage name, and the value is a sub-table specifying the gravity parameters. Examples are given below:
+Create a new key–value pair under the `gravity_param` table, where the key is the internal stage name, and the value is a sub-table specifying the gravity parameters, where:
+
+- `is_gravity_normal` determines if the stage should assume a flat gravitational plane.
+- `pos.x` determines the position of the custom center of gravity along the x-axis.
+- `pos.y` determines the position of the custom center of gravity along the y-axis.
+
+Examples are given below:
 
 ```toml
 [gravity_param]
