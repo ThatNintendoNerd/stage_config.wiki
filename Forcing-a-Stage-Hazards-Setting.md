@@ -4,7 +4,11 @@ stage_config allows a mod creator to guarantee the behavior of a stage resulting
 
 # Configuration
 
-Create a new key–value pair under the `gimmick_param` table, where the key is the internal stage name, and the value is a sub-table specifying the stage hazards parameters, where `is_gimmick` is a Boolean value determining if stage hazards are enabled. Examples are given below:
+Create a new key–value pair under the `gimmick_param` table, where the key is the internal stage name, and the value is a sub-table specifying the stage hazards parameters, where:
+
+- `is_gimmick` determines if stage hazards are enabled.
+
+Examples are given below:
 
 ```toml
 [gimmick_param]
